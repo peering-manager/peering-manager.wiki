@@ -11,3 +11,5 @@ This page is here for people to drop their ideas about features or the ways some
 6. In "Autonomous Systems" display all sessions with that network
 7. Display PDB data in "Autonomous Systems"
 8. Email notifications about different stuff (discovered/abandoned sessions)
+...
+20. Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
