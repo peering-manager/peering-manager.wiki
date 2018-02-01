@@ -2,14 +2,24 @@
 
 This page is here for people to drop their ideas about features or the ways somethings should work in Peering Manager. Feel free to edit it but do not delete other people ideas.
 
-1. Auto discovery of existing peering sessions (based on IX prefixes)
-2. Peering sessions states
-3. Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP)
+## Unsorted
+
+  * Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP)
 3.1 And/or highlight missing sessions of current peering partners in "Internet Exchanges -> Available Peers" list
-4. Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
-5. Document private peerings (non-IXP)
-6. In "Autonomous Systems" display all sessions with that network
-7. Display PDB data in "Autonomous Systems"
-8. Email notifications about different stuff (discovered/abandoned sessions)
-...
-20. Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
+  * Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
+  * Document private peerings (non-IXP)
+  * Display PDB data in "Autonomous Systems"
+  * Email notifications about different stuff (discovered/abandoned sessions)
+  * ...
+  * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
+
+## Need more details
+
+## Accepted
+
+  * Auto discovery of existing peering sessions (based on IX prefixes)
+  * Peering sessions states
+
+## Implemented
+
+  * In "Autonomous Systems" display all sessions with that network ([commit](https://github.com/respawner/peering-manager/commit/4288b6e1891fffe7a5e2b7fbad5b9eda26fd286f))
