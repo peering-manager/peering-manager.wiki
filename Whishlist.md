@@ -12,6 +12,7 @@ This page is here for people to drop their ideas about features or the ways some
   * Email notifications about different stuff (discovered/abandoned sessions)
   * ...
   * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
+  * Display common peering points with third-party ASN.
 
 ## Need more details
 
