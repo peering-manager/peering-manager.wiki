@@ -18,7 +18,7 @@ This page is here for people to drop their ideas about features or the ways some
 
 ## Accepted
 
-  * Auto discovery of existing peering sessions (based on IX prefixes) -- **_in progress_**
+  * Auto discovery of existing peering sessions (based on IX prefixes) -- **_need testing_**
   * Peering sessions states
   * Display common peering points with third-party ASN
 
