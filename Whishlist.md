@@ -18,10 +18,10 @@ This page is here for people to drop their ideas about features or the ways some
 
 ## Accepted
 
-  * Auto discovery of existing peering sessions (based on IX prefixes) -- **_need testing_**
   * Peering sessions states
   * Display common peering points with third-party ASN
 
 ## Implemented
 
   * In "Autonomous Systems" display all sessions with that network ([commit](https://github.com/respawner/peering-manager/commit/4288b6e1891fffe7a5e2b7fbad5b9eda26fd286f))
+  * Auto discovery of existing peering sessions (based on IX prefixes) ([commit](https://github.com/respawner/peering-manager/commit/31e080e6636acad8e9e58c1df50ea3b6fd6428c3))
