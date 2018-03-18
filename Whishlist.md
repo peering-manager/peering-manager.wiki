@@ -10,6 +10,11 @@ This page is here for people to drop their ideas about features or the ways some
   * Display PDB data in "Autonomous Systems"
   * Notifications about different stuff (discovered/abandoned sessions) (email, telegram)
   * Generate prefix list for each AS
+  * Generate IRR objects
+  * BGP import/export policies
+  * BGP sessions status
+  * More info for AS and IX (eg. contact details)
+  * API connector for external peering form (or propose an integrated peering form)
   * ...
   * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
   
