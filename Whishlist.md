@@ -25,6 +25,7 @@ This page is here for people to drop their ideas about features or the ways some
 
   * Peering sessions states
   * Display common peering points with third-party ASN
+  * Feature to enable/disable peering sessions
 
 ## Implemented
 
