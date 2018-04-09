@@ -24,7 +24,6 @@ This page is here for people to drop their ideas about features or the ways some
 
   * Peering sessions states
   * Display common peering points with third-party ASN
-  * Feature to enable/disable peering sessions
   * More info for AS and IX (eg. contact details)
 
 ## Implemented
@@ -32,3 +31,4 @@ This page is here for people to drop their ideas about features or the ways some
   * In "Autonomous Systems" display all sessions with that network ([commit](https://github.com/respawner/peering-manager/commit/4288b6e1891fffe7a5e2b7fbad5b9eda26fd286f))
   * Auto discovery of existing peering sessions (based on IX prefixes) ([commit](https://github.com/respawner/peering-manager/commit/31e080e6636acad8e9e58c1df50ea3b6fd6428c3))
   * Bulk delete peering sessions, AS, etc. ([commit](https://github.com/respawner/peering-manager/commit/04e199e5c90cae81b14a03dafdc62638c5d2136d))
+  * Feature to enable/disable peering sessions ([commit](https://github.com/respawner/peering-manager/commit/b586de45fad8c8c0a581e20fdfb3fe65976021fa))
