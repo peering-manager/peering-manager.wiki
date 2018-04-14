@@ -23,6 +23,7 @@ This page is here for people to drop their ideas about features or the ways some
 ## Accepted
 
   * Peering sessions states
+  * Notify peer when peering session is down
   * Display common peering points with third-party ASN
   * More info for AS and IX (eg. contact details)
 
