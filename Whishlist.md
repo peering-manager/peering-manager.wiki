@@ -23,7 +23,6 @@ This page is here for people to drop their ideas about features or the ways some
 
 ## Accepted
 
-  * Peering sessions states
   * Notify peer when peering session is down
   * Display common peering points with third-party ASN
   * More info for AS and IX (eg. contact details)
@@ -34,3 +33,4 @@ This page is here for people to drop their ideas about features or the ways some
   * Auto discovery of existing peering sessions (based on IX prefixes) ([commit](https://github.com/respawner/peering-manager/commit/31e080e6636acad8e9e58c1df50ea3b6fd6428c3))
   * Bulk delete peering sessions, AS, etc. ([commit](https://github.com/respawner/peering-manager/commit/04e199e5c90cae81b14a03dafdc62638c5d2136d))
   * Feature to enable/disable peering sessions ([commit](https://github.com/respawner/peering-manager/commit/b586de45fad8c8c0a581e20fdfb3fe65976021fa))
+  * Peering sessions states ([commit](https://github.com/respawner/peering-manager/commit/5c89de2d99fc9ecc65d9b73087604856025c919c))
