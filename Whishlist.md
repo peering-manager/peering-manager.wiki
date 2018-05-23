@@ -12,7 +12,6 @@ This page is here for people to drop their ideas about features or the ways some
   * Generate IRR objects
   * BGP import/export policies
   * API connector for external peering form (or propose an integrated peering form)
-  * Add a password to peers which require it.
   * ...
   * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
   
@@ -26,6 +25,7 @@ This page is here for people to drop their ideas about features or the ways some
   * Notify peer when peering session is down
   * Display common peering points with third-party ASN
   * More info for AS and IX (eg. contact details)
+  * Add a password to peers which require it
 
 ## Implemented
 
