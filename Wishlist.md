@@ -1,4 +1,4 @@
-# Whishlist
+# Wishlist
 
 This page is here for people to drop their ideas about features or the ways somethings should work in Peering Manager. Feel free to edit it but do not delete other people ideas.
 
@@ -7,6 +7,7 @@ This page is here for people to drop their ideas about features or the ways some
   * Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP) and/or highlight missing sessions of current peering partners in "Internet Exchanges -> Available Peers" list
   * Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
   * Document private peerings (non-IXP)
+  * Document upstream peerings (IP transit)
   * Notifications about different stuff (discovered/abandoned sessions) (email, telegram)
   * Generate prefix list for each AS
   * Generate IRR objects
