@@ -28,7 +28,7 @@ This page is here for people to drop their ideas about features or the ways some
 
 ## Work In Progress
 
-  * Display common peering points with third-party ASN
+  * Display common peering points with third-party ASN ([FR #24](https://github.com/respawner/peering-manager/issues/24))
 
 ## Implemented
 
