@@ -22,10 +22,13 @@ This page is here for people to drop their ideas about features or the ways some
 ## Accepted (can create issue for feature request with details)
 
   * Notify peer when peering session is down
-  * Display common peering points with third-party ASN
   * More info for AS and IX (eg. contact details)
   * Document private peerings (non-IXP)
   * Document upstream peerings (IP transit)
+
+## Work In Progress
+
+  * Display common peering points with third-party ASN
 
 ## Implemented
 
