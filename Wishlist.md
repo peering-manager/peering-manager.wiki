@@ -7,7 +7,6 @@ This page is here for people to drop their ideas about features or the ways some
   * Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP) and/or highlight missing sessions of current peering partners in "Internet Exchanges -> Available Peers" list
   * Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
   * Notifications about different stuff (discovered/abandoned sessions) (email, telegram)
-  * Generate prefix list for each AS
   * Generate IRR objects
   * BGP import/export policies
   * API connector for external peering form (or propose an integrated peering form)
@@ -25,6 +24,7 @@ This page is here for people to drop their ideas about features or the ways some
   * More info for AS and IX (eg. contact details)
   * Document private peerings (non-IXP)
   * Document upstream peerings (IP transit)
+  * Generate prefix list for each AS
 
 ## Work In Progress
 
