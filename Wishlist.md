@@ -22,8 +22,6 @@ This page is here for people to drop their ideas about features or the ways some
 
   * Notify peer when peering session is down
   * More info for AS and IX (eg. contact details)
-  * Document private peerings (non-IXP)
-  * Document upstream peerings (IP transit)
   * Generate prefix list for each AS
 
 ## Work In Progress
@@ -38,3 +36,4 @@ This page is here for people to drop their ideas about features or the ways some
   * Feature to enable/disable peering sessions ([commit](https://github.com/respawner/peering-manager/commit/b586de45fad8c8c0a581e20fdfb3fe65976021fa))
   * Peering sessions states ([commit](https://github.com/respawner/peering-manager/commit/5c89de2d99fc9ecc65d9b73087604856025c919c))
   * Add a password to peers which require it ([commit](https://github.com/respawner/peering-manager/commit/d433bf14a61023453295aa2dc280c4e9c3c7ee2d))
+  * Document private peerings (non-IXP) and upstream peerings (IP transit) ([commit](https://github.com/respawner/peering-manager/commit/aa5f2ef63a99f4bf6416a24bbbe6c57e055ae3cb))
