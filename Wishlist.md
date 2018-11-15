@@ -8,7 +8,6 @@ This page is here for people to drop their ideas about features or the ways some
   * Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
   * Notifications about different stuff (discovered/abandoned sessions) (email, telegram)
   * Generate IRR objects
-  * BGP import/export policies
   * API connector for external peering form (or propose an integrated peering form)
   * ...
   * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
@@ -37,3 +36,4 @@ This page is here for people to drop their ideas about features or the ways some
   * Peering sessions states ([commit](https://github.com/respawner/peering-manager/commit/5c89de2d99fc9ecc65d9b73087604856025c919c))
   * Add a password to peers which require it ([commit](https://github.com/respawner/peering-manager/commit/d433bf14a61023453295aa2dc280c4e9c3c7ee2d))
   * Document private peerings (non-IXP) and upstream peerings (IP transit) ([commit](https://github.com/respawner/peering-manager/commit/aa5f2ef63a99f4bf6416a24bbbe6c57e055ae3cb))
+  * BGP import/export policies ([commit](https://github.com/respawner/peering-manager/commit/2808e658ea270c258f9087759dc3e1b963b7dc0e))
