@@ -25,8 +25,6 @@ This page is here for people to drop their ideas about features or the ways some
 
 ## Work In Progress
 
-  * Display common peering points with third-party ASN ([FR #24](https://github.com/respawner/peering-manager/issues/24))
-
 ## Implemented
 
   * In "Autonomous Systems" display all sessions with that network ([commit](https://github.com/respawner/peering-manager/commit/4288b6e1891fffe7a5e2b7fbad5b9eda26fd286f))
@@ -37,3 +35,4 @@ This page is here for people to drop their ideas about features or the ways some
   * Add a password to peers which require it ([commit](https://github.com/respawner/peering-manager/commit/d433bf14a61023453295aa2dc280c4e9c3c7ee2d))
   * Document private peerings (non-IXP) and upstream peerings (IP transit) ([commit](https://github.com/respawner/peering-manager/commit/aa5f2ef63a99f4bf6416a24bbbe6c57e055ae3cb))
   * BGP import/export policies ([commit](https://github.com/respawner/peering-manager/commit/2808e658ea270c258f9087759dc3e1b963b7dc0e))
+  * Display common peering points with third-party ASN ([commit](https://github.com/respawner/peering-manager/commit/e5a12f91c281db17298584170c4fba9084120062))
