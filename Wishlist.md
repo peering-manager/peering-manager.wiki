@@ -6,9 +6,6 @@ This page is here for people to drop their ideas about features or the ways some
 
   * Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP) and/or highlight missing sessions of current peering partners in "Internet Exchanges -> Available Peers" list
   * Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
-  * Notifications about different stuff (discovered/abandoned sessions) (email, telegram)
-  * Generate IRR objects
-  * API connector for external peering form (or propose an integrated peering form)
   * ...
   * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
   
@@ -22,6 +19,9 @@ This page is here for people to drop their ideas about features or the ways some
   * Notify peer when peering session is down
   * More info for AS and IX (eg. contact details)
   * Generate prefix list for each AS
+  * Notifications about different stuff (discovered/abandoned sessions/configuration deployed) (email, telegram, slack)
+  * Generate IRR objects
+  * Expose an API to be able to use Peering Manager from in-house code [FR #41](https://github.com/respawner/peering-manager/issues/41)
 
 ## Work In Progress
 
