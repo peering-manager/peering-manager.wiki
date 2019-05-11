@@ -17,8 +17,6 @@ This page is here for people to drop their ideas about features or the ways some
 ## Accepted (can create issue for feature request with details)
 
   * Notify peer when peering session is down
-  * More info for AS and IX (eg. contact details)
-  * Generate prefix list for each AS
   * Notifications about different stuff (discovered/abandoned sessions/configuration deployed) (email, telegram, slack)
   * Generate IRR objects
 
@@ -36,3 +34,5 @@ This page is here for people to drop their ideas about features or the ways some
   * BGP import/export policies ([commit](https://github.com/respawner/peering-manager/commit/2808e658ea270c258f9087759dc3e1b963b7dc0e))
   * Display common peering points with third-party ASN ([commit](https://github.com/respawner/peering-manager/commit/e5a12f91c281db17298584170c4fba9084120062))
   * Expose an API to be able to use Peering Manager from in-house code ([commit](https://github.com/respawner/peering-manager/commit/b61119b92b688e39af73d9340191b9e4c9fbc9cb))
+  * More info for AS and IX (eg. contact details) ([commit](https://github.com/respawner/peering-manager/commit/314cb13c64ed8d2e0eab137b6166770a9628c94e))
+  * Generate prefix list for each AS ([commit](https://github.com/respawner/peering-manager/commit/d5a3056e5954d35afbd7864e4d07134f03dbeb6a))
