@@ -10,7 +10,7 @@ For each model, we have to decide if a field should appear when adding/editing, 
 
 #### AutonomousSystem
 
-| Field Name                                     | Add/Edit   | Bulk Edit  | Filter By |
+| Field Name                                     | Add/Edit   | Bulk Edit  | Filter By  |
 | ---------------------------------------------- | ---------- | ---------- | ---------- |
 | `asn`                                          | :question: | :question: | :question: |
 | `name`                                         | :question: | :question: | :question: |
@@ -27,3 +27,12 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `import_routing_policies`                      | :question: | :question: | :question: |
 | `export_routing_policies`                      | :question: | :question: | :question: |
 | `potential_internet_exchange_peering_sessions` | :question: | :question: | :question: |
+
+#### Community
+
+| Field Name | Add/Edit   | Bulk Edit  | Filter By  |
+| ---------- | ---------- | ---------- | ---------- |
+| `name`     | :question: | :question: | :question: |
+| `value`    | :question: | :question: | :question: |
+| `type`     | :question: | :question: | :question: |
+| `comment`  | :question: | :question: | :question: |
