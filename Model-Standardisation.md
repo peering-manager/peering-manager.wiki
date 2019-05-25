@@ -36,3 +36,11 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `value`    | :question: | :question: | :question: |
 | `type`     | :question: | :question: | :question: |
 | `comment`  | :question: | :question: | :question: |
+
+#### ConfigurationTemplate
+
+| Field Name  | Add/Edit   | Bulk Edit  | Filter By  |
+| ----------- | ---------- | ---------- | ---------- |
+| `name`      | :question: | :question: | :question: |
+| `template ` | :question: | :question: | :question: |
+| `comment`   | :question: | :question: | :question: |
