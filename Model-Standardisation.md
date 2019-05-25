@@ -44,3 +44,26 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `name`      | :question: | :question: | :question: |
 | `template ` | :question: | :question: | :question: |
 | `comment`   | :question: | :question: | :question: |
+
+#### Router
+
+| Field Name          | Add/Edit   | Bulk Edit  | Filter By  |
+| ------------------- | ---------- | ---------- | ---------- |
+| `name`              | :question: | :question: | :question: |
+| `hostname`          | :question: | :question: | :question: |
+| `platform`          | :question: | :question: | :question: |
+| `encrypt_passwords` | :question: | :question: | :question: |
+| `comment`           | :question: | :question: | :question: |
+| `netbox_device_id`  | :question: | :question: | :question: |
+| `use_netbox`        | :question: | :question: | :question: |
+
+#### RoutingPolicy
+
+| Field Name       | Add/Edit   | Bulk Edit  | Filter By  |
+| ---------------- | ---------- | ---------- | ---------- |
+| `name`           | :question: | :question: | :question: |
+| `slug `          | :question: | :question: | :question: |
+| `type`           | :question: | :question: | :question: |
+| `weight`         | :question: | :question: | :question: |
+| `address_family` | :question: | :question: | :question: |
+| `comment`        | :question: | :question: | :question: |
