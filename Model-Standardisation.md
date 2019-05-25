@@ -4,9 +4,9 @@ All models should propose some actions for fields when adding/editing/filtering 
 
 For each model, we have to decide if a field should appear when adding/editing, bulk editing and filtering. This will be listed in table. The convention is the following:
 
-  * :question: (code `:question:`), we don't know yet
-  * :x: (code `:x:`), should not appear
-  * :white_check_mark: (code `:white_check_mark:`), should appear
+  * ❓(code `:question:`), we don't know yet
+  * ❌(code `:x:`), should not appear
+  * ✅(code `:white_check_mark:`), should appear
 
 #### AutonomousSystem
 
