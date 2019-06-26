@@ -28,6 +28,19 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `export_routing_policies`                      | :question: | :question: | :question: |
 | `potential_internet_exchange_peering_sessions` | :question: | :question: | :question: |
 
+#### BGPGroup
+
+| Field Name                                     | Add/Edit   | Bulk Edit  | Filter By  |
+| ---------------------------------------------- | ---------- | ---------- | ---------- |
+| `name`                                         | :question: | :question: | :question: |
+| `slug`                                         | :question: | :question: | :question: |
+| `comment`                                      | :question: | :question: | :question: |
+| `import_routing_policies`                      | :question: | :question: | :question: |
+| `export_routing_policies`                      | :question: | :question: | :question: |
+| `communities`                                  | :question: | :question: | :question: |
+| `check_bgp_session_states`                     | :question: | :question: | :question: |
+| `bgp_session_states_update`                    | :question: | :question: | :question: |
+
 #### Community
 
 | Field Name | Add/Edit   | Bulk Edit  | Filter By  |
@@ -44,6 +57,87 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `name`      | :question: | :question: | :question: |
 | `template ` | :question: | :question: | :question: |
 | `comment`   | :question: | :question: | :question: |
+
+#### DirectPeeringSession
+
+| Field Name                                     | Add/Edit   | Bulk Edit  | Filter By  |
+| ---------------------------------------------- | ---------- | ---------- | ---------- |
+| `name`                                         | :question: | :question: | :question: |
+| `slug`                                         | :question: | :question: | :question: |
+| `comment`                                      | :question: | :question: | :question: |
+| `import_routing_policies`                      | :question: | :question: | :question: |
+| `export_routing_policies`                      | :question: | :question: | :question: |
+| `communities`                                  | :question: | :question: | :question: |
+| `check_bgp_session_states`                     | :question: | :question: | :question: |
+| `bgp_session_states_update`                    | :question: | :question: | :question: |
+| `peeringdb_id`                                 | :question: | :question: | :question: |
+| `ipv6_address`                                 | :question: | :question: | :question: |
+| `ipv4_address`                                 | :question: | :question: | :question: |
+| `router`                                       | :question: | :question: | :question: |
+| `autonomous_system`                            | :question: | :question: | :question: |
+| `ip_address`                                   | :question: | :question: | :question: |
+| `password`                                     | :question: | :question: | :question: |
+| `multihop_ttl`                                 | :question: | :question: | :question: |
+| `enabled`                                      | :question: | :question: | :question: |
+| `import_routing_policies`                      | :question: | :question: | :question: |
+| `export_routing_policies`                      | :question: | :question: | :question: |
+| `bgp_state`                                    | :question: | :question: | :question: |
+| `received_prefix_count`                        | :question: | :question: | :question: |
+| `advertised_prefix_count`                      | :question: | :question: | :question: |
+| `last_established_state`                       | :question: | :question: | :question: |
+| `comment`                                      | :question: | :question: | :question: |
+| `local_asn`                                    | :question: | :question: | :question: |
+| `bgp_group`                                    | :question: | :question: | :question: |
+| `relationship`                                 | :question: | :question: | :question: |
+| `router`                                       | :question: | :question: | :question: |
+
+#### InternetExchange
+
+| Field Name                                     | Add/Edit   | Bulk Edit  | Filter By  |
+| ---------------------------------------------- | ---------- | ---------- | ---------- |
+| `name`                                         | :question: | :question: | :question: |
+| `slug`                                         | :question: | :question: | :question: |
+| `comment`                                      | :question: | :question: | :question: |
+| `import_routing_policies`                      | :question: | :question: | :question: |
+| `export_routing_policies`                      | :question: | :question: | :question: |
+| `communities`                                  | :question: | :question: | :question: |
+| `check_bgp_session_states`                     | :question: | :question: | :question: |
+| `bgp_session_states_update`                    | :question: | :question: | :question: |
+| `peeringdb_id`                                 | :question: | :question: | :question: |
+| `ipv6_address`                                 | :question: | :question: | :question: |
+| `ipv4_address`                                 | :question: | :question: | :question: |
+| `router`                                       | :question: | :question: | :question: |
+
+#### InternetExchangePeeringSession
+
+| Field Name                                     | Add/Edit   | Bulk Edit  | Filter By  |
+| ---------------------------------------------- | ---------- | ---------- | ---------- |
+| `name`                                         | :question: | :question: | :question: |
+| `slug`                                         | :question: | :question: | :question: |
+| `comment`                                      | :question: | :question: | :question: |
+| `import_routing_policies`                      | :question: | :question: | :question: |
+| `export_routing_policies`                      | :question: | :question: | :question: |
+| `communities`                                  | :question: | :question: | :question: |
+| `check_bgp_session_states`                     | :question: | :question: | :question: |
+| `bgp_session_states_update`                    | :question: | :question: | :question: |
+| `peeringdb_id`                                 | :question: | :question: | :question: |
+| `ipv6_address`                                 | :question: | :question: | :question: |
+| `ipv4_address`                                 | :question: | :question: | :question: |
+| `router`                                       | :question: | :question: | :question: |
+| `autonomous_system`                            | :question: | :question: | :question: |
+| `ip_address`                                   | :question: | :question: | :question: |
+| `password`                                     | :question: | :question: | :question: |
+| `multihop_ttl`                                 | :question: | :question: | :question: |
+| `enabled`                                      | :question: | :question: | :question: |
+| `import_routing_policies`                      | :question: | :question: | :question: |
+| `export_routing_policies`                      | :question: | :question: | :question: |
+| `bgp_state`                                    | :question: | :question: | :question: |
+| `received_prefix_count`                        | :question: | :question: | :question: |
+| `advertised_prefix_count`                      | :question: | :question: | :question: |
+| `last_established_state`                       | :question: | :question: | :question: |
+| `comment`                                      | :question: | :question: | :question: |
+| `internet_exchange`                            | :question: | :question: | :question: |
+| `is_route_server`                              | :question: | :question: | :question: |
 
 #### Router
 
