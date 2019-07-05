@@ -7,6 +7,7 @@ For each model, we have to decide if a field should appear when adding/editing, 
   * :question: (code `:question:`), we don't know yet
   * :x: (code `:x:`), should not appear
   * :white_check_mark: (code `:white_check_mark:`), should appear
+  * :+1: (code: `:+1:`), appearing
 
 #### AutonomousSystem
 
