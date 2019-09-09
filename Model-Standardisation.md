@@ -161,5 +161,5 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `type`           | :+1:       | :+1:               | :+1:                              |
 | `weight`         | :+1:       | :+1:               | :+1:                              |
 | `address_family` | :+1:       | :+1:               | :+1:                              |
-| `comment`        | :+1:       | :x:                | :question:                        |
+| `comment`        | :+1:       | :x:                | :x:                               |
 | `tags`           | :+1:       | :white_check_mark: | :white_check_mark:                |
