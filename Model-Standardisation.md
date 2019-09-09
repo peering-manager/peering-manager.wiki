@@ -51,14 +51,6 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `type`     | :question: | :question: | :question: |
 | `comment`  | :question: | :question: | :question: |
 
-#### ConfigurationTemplate
-
-| Field Name  | Add/Edit   | Bulk Edit  | Filter By  |
-| ----------- | ---------- | ---------- | ---------- |
-| `name`      | :question: | :question: | :question: |
-| `template ` | :question: | :question: | :question: |
-| `comment`   | :question: | :question: | :question: |
-
 #### DirectPeeringSession
 
 | Field Name                                     | Add/Edit   | Bulk Edit  | Filter By  |
@@ -161,5 +153,15 @@ For each model, we have to decide if a field should appear when adding/editing, 
 | `type`           | :+1:       | :+1:               | :+1:                              |
 | `weight`         | :+1:       | :+1:               | :+1:                              |
 | `address_family` | :+1:       | :+1:               | :+1:                              |
-| `comment`        | :+1:       | :x:                | :+1: (via q filter)               |
+| `comments`       | :+1:       | :x:                | :+1: (via q filter)               |
 | `tags`           | :+1:       | :white_check_mark: | :white_check_mark:                |
+
+#### Template
+
+| Field Name  | Add/Edit | Bulk Edit | Filter By           |
+| ----------- | -------- | --------- | ------------------- |
+| `name`      | :+1:     | :x:       | :+1: (via q filter) |
+| `type`      | :+1:     | :x:       | :+1:                |
+| `template ` | :+1:     | :x:       | :+1: (via q filter) |
+| `comments`  | :+1:     | :x:       | :+1: (via q filter) |
+| `tags`      | :+1:     | :x:       | :white_check_mark:  |
