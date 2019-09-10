@@ -44,12 +44,13 @@ For each model, we have to decide if a field should appear when adding/editing, 
 
 #### Community
 
-| Field Name | Add/Edit   | Bulk Edit  | Filter By  |
-| ---------- | ---------- | ---------- | ---------- |
-| `name`     | :question: | :question: | :question: |
-| `value`    | :question: | :question: | :question: |
-| `type`     | :question: | :question: | :question: |
-| `comment`  | :question: | :question: | :question: |
+| Field Name | Add/Edit | Bulk Edit          | Filter By           |
+| ---------- | -------- | ------------------ | ------------------- |
+| `name`     | :+1:     | :x:                | :+1: (via q filter) |
+| `value`    | :+1:     | :x:                | :+1: (via q filter) |
+| `type`     | :+1:     | :+1:               | :+1:                |
+| `comments` | :+1:     | :+1:               | :+1: (via q filter) |
+| `tags`     | :+1:     | :white_check_mark: | :white_check_mark:  |
 
 #### DirectPeeringSession
 
@@ -146,15 +147,15 @@ For each model, we have to decide if a field should appear when adding/editing, 
 
 #### RoutingPolicy
 
-| Field Name       | Add/Edit   | Bulk Edit          | Filter By                         |
-| ---------------- | ---------- | ------------------ | --------------------------------- |
-| `name`           | :+1:       | :x:                | :+1: (via q filter)               |
-| `slug `          | :+1:       | :x:                | :+1: (via q filter)               |
-| `type`           | :+1:       | :+1:               | :+1:                              |
-| `weight`         | :+1:       | :+1:               | :+1:                              |
-| `address_family` | :+1:       | :+1:               | :+1:                              |
-| `comments`       | :+1:       | :x:                | :+1: (via q filter)               |
-| `tags`           | :+1:       | :white_check_mark: | :white_check_mark:                |
+| Field Name       | Add/Edit | Bulk Edit          | Filter By           |
+| ---------------- | -------- | ------------------ | ------------------- |
+| `name`           | :+1:     | :x:                | :+1: (via q filter) |
+| `slug `          | :+1:     | :x:                | :+1: (via q filter) |
+| `type`           | :+1:     | :+1:               | :+1:                |
+| `weight`         | :+1:     | :+1:               | :+1:                |
+| `address_family` | :+1:     | :+1:               | :+1:                |
+| `comments`       | :+1:     | :+1:               | :+1: (via q filter) |
+| `tags`           | :+1:     | :white_check_mark: | :white_check_mark:  |
 
 #### Template
 
