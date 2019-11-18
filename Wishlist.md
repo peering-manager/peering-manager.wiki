@@ -36,3 +36,4 @@ This page is here for people to drop their ideas about features or the ways some
   * Expose an API to be able to use Peering Manager from in-house code ([commit](https://github.com/respawner/peering-manager/commit/b61119b92b688e39af73d9340191b9e4c9fbc9cb))
   * More info for AS and IX (eg. contact details) ([commit](https://github.com/respawner/peering-manager/commit/314cb13c64ed8d2e0eab137b6166770a9628c94e))
   * Generate prefix list for each AS ([commit](https://github.com/respawner/peering-manager/commit/d5a3056e5954d35afbd7864e4d07134f03dbeb6a))
+  * Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP) and/or highlight missing sessions of current peering partners in "Internet Exchanges -> Available Peers" list ([commit](https://github.com/respawner/peering-manager/commit/0e2e99af69efee2d50ac0f24327e5b6db1fadaaf))
