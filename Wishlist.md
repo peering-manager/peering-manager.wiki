@@ -7,8 +7,8 @@ This page is here for people to drop their ideas about features or the ways some
   * Discover missing sessions (e.g. existing peering partner joins an IXP your own ASN is already present at / joined with second router to IXP) and/or highlight missing sessions of current peering partners in "Internet Exchanges -> Available Peers" list
   * Discover abandoned peerings (BGP is down, network left IXP) (Might require all peers to have clean PDB entry)
   * ...
-  * Integrate something like AS-Stats (https://github.com/manuelkasper/AS-Stats)
-  
+  * Integrate something like [AS-Stats](https://github.com/manuelkasper/AS-Stats) or even [Kentik](https://www.kentik.com/)
+  * Update peering sessions details using BMP messages
 
 ## Need more details
 
